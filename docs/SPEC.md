@@ -17,3 +17,6 @@ Version: 1.1.2. This public release preserves the existing white/gray UI, violet
 
 ## Documentation
 Provide an attractive Chinese README with the new logo, synthetic screenshots, download/build instructions, MIT license, MCP configuration using generic paths, release notes, security/reporting guidance and explicit current limitations. Do not publish local user task counts, backup identifiers or machine fingerprints.
+
+## Validation status
+Implementation and independent path-boundary review completed. 198 assertions and installer integration workflows passed, including a standalone workspace outside the source checkout. Earlier private builds use a different ownership-marker format and require fresh installation plus data-only migration; their local installations are not modified by this publication.

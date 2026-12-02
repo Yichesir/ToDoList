@@ -1,0 +1,40 @@
+# Build and local tool artifacts
+.build/
+.tools/
+.publish/
+.local/
+test-output/
+*.pdb
+*.user
+*.suo
+*.log
+
+# User installations, databases and backups
+installed/
+data/
+backups/
+**/.updates/
+**/qing.json
+**/qing.json.bak
+**/ui.json
+**/ui.json.bak
+**/ui.json.invalid-*
+.qing-install
+
+# Credentials and machine-local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+
+# Distribute binaries and checksums through GitHub Releases
+release/*.exe
+release/*.zip
+release/*.patch
+release/SHA256SUMS.txt

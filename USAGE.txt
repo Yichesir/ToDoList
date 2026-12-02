@@ -1,0 +1,31 @@
+ToDoList 1.1.2
+
+将安装包放在可写文件夹后运行。独立下载包默认安装到旁边的 installed\Qing。
+运行安装目录中的 Qing.exe 打开应用。产品展示名为 ToDoList，内部文件名保留兼容。
+需要 Windows 10/11 与 .NET Framework 4.8。无需 Node.js、Python 或额外应用运行时。
+
+关闭窗口、最小化或 Esc 隐藏到托盘；双击托盘恢复。托盘菜单可真正退出。
+输入标题后 Enter 快速添加；详细添加设置备注、日期、优先级和目标。
+双击编辑，Space 完成/恢复，Delete 删除，Ctrl+N 新建，Ctrl+F 搜索。
+日期回顾可查看过往任务。短期/长期目标可关联任务和设置期限。
+
+计时：25 分钟番茄钟、5 分钟休息或 1–1440 分钟倒计时。
+暂停后可继续；退出和更新保存计时，下次启动恢复。
+连接与设置中可切换桌面待办、独立计时器及计时置顶。
+桌面组件附着 Explorer 桌面层；普通窗口可覆盖它。拖动顶部移动组件。
+
+MCP：在连接与设置复制实际配置。Qing.Mcp.exe 为 stdio 服务，按需启动。
+桌面和 MCP 必须指向同一 data 目录。未连接时 MCP 不运行，没有网络监听端口。
+可用工具：list_tasks/add_task/update_task/delete_task/list_goals/add_goal/update_goal/delete_goal。
+
+数据默认保存在安装目录的 data。qing.json 是数据库，qing.json.bak 为上一版本。
+ui.json 保存组件及计时状态。数据库未加密；备份前退出应用并断开 MCP。
+上限 10000 任务、1000 目标、64 MiB。损坏文件不会被静默清空。
+
+更新：将新版安装包放进当前工作目录，在连接与设置选择从安装包更新。
+更新会短暂重启，保留数据并支持程序文件回滚；无自动联网下载。
+卸载：运行原安装包或安装目录中的 Qing-Setup.exe，选择已有安装目录后卸载。
+卸载保留 data、用户文件和安装标记；正在运行的安装器也会保留。
+
+仓库与文档：https://github.com/Yichesir/ToDoList
+下载与校验：https://github.com/Yichesir/ToDoList/releases/latest
