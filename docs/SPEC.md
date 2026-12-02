@@ -16,7 +16,7 @@ Version: 1.1.2. This public release preserves the existing white/gray UI, violet
 - Test install, repair, uninstall, custom-data preservation, update readiness and rollback in an isolated workspace whose path differs from the source checkout. Verify the packaged binary and payload contain no private build paths.
 
 ## Documentation
-Provide an attractive Chinese README with the new logo, synthetic screenshots, download/build instructions, MIT license, MCP configuration using generic paths, release notes, security/reporting guidance and explicit current limitations. Do not publish local user task counts, backup identifiers or machine fingerprints.
+Provide an attractive, product-focused Chinese README: introduce the application through its features and screenshots, then explain downloading, everyday use, MCP connection and building from source. Keep setup requirements and actionable installation steps concise. Detailed security, signing/checksum guidance, storage internals, compatibility limits, test reports and publication-process notes belong in their dedicated documentation rather than the project homepage. Link to those documents where useful. Do not publish local user task counts, backup identifiers or machine fingerprints.
 
 ## Validation status
 Implementation and independent path-boundary review completed. 198 assertions and installer integration workflows passed, including a standalone workspace outside the source checkout. Earlier private builds use a different ownership-marker format and require fresh installation plus data-only migration; their local installations are not modified by this publication.

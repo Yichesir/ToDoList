@@ -1,125 +1,87 @@
-<p align="center"><img src="assets/logo-small.png" width="64" alt="ToDoList Logo"></p>
-
 ![ToDoList · 任务 · 目标 · 专注](assets/cover.png)
 
-<p align="center"><b>本地优先的 Windows 桌面待办应用</b><br>原生界面 · 桌面组件 · 番茄钟 · MCP 自动化</p>
+<p align="center">一款轻量的 Windows 桌面待办应用，集任务管理、长短期目标、番茄钟和 MCP 连接于一体。</p>
 
-<p align="center"><a href="https://github.com/Yichesir/ToDoList/releases/latest">下载最新版</a> · <a href="docs/MCP.md">连接 MCP</a> · <a href="docs/SPEC.md">产品规格</a> · <a href="LICENSE">MIT License</a></p>
+<p align="center"><a href="https://github.com/Yichesir/ToDoList/releases/latest"><b>下载最新版</b></a> · <a href="docs/MCP.md">连接 MCP</a> · <a href="docs/UPDATES.md">使用与更新</a> · <a href="LICENSE">MIT License</a></p>
 
----
+![ToDoList 主界面](assets/screenshot.png)
 
-## 开始使用
+## 功能
 
-1. 从 [GitHub Releases](https://github.com/Yichesir/ToDoList/releases/latest) 下载 **[ToDoList-1.1.2-Setup.exe](https://github.com/Yichesir/ToDoList/releases/download/v1.1.2/ToDoList-1.1.2-Setup.exe)**。
-2. 把安装包放在你希望保存程序与数据的可写文件夹，例如 `C:\ToDoList`，再运行「安装 / 修复」。
-3. 独立下载的安装包默认安装到其旁边的 `installed\Qing` 子目录。运行安装目录中的 `Qing.exe`。
-
-需要 **Windows 10/11 和 .NET Framework 4.8**。应用不使用浏览器内核，无需 Node.js、Python 或额外下载的运行时；Python 仅用于可选 MCP 开发测试。安装器不会修改注册表、全局 PATH 或系统服务。安装包未签名，可将文件的 SHA-256 与 Release 中的 `SHA256SUMS.txt` 比对。
-
-产品名称为 **ToDoList**。内部 `Qing.exe`、`Qing.Mcp.exe` 文件名和 `qing` 配置键为兼容已有连接而保留。
-
-## 任务、目标与专注
-
-![ToDoList 实际窗口，内容为合成演示任务](assets/screenshot.png)
-
-| 功能 | 使用方式 |
+| 功能 | 说明 |
 | :--- | :--- |
-| 任务管理 | 输入标题后按 Enter 快速添加；详细编辑支持备注、日期、优先级和关联目标 |
-| 日期回顾 | 按日期查阅与修改历史任务，组合关键词和完成状态筛选 |
-| 长短期目标 | 设置期限，关联任务查看进度，也可手动标记目标完成 |
-| 专注计时 | 25 分钟番茄钟、5 分钟休息，或 1–1,440 分钟倒计时 |
-| 托盘后台 | 关闭、最小化或 Esc 隐藏主窗；双击托盘恢复，菜单中真正退出 |
-| MCP 连接 | 让支持 stdio MCP 的客户端读取、创建、修改或删除本地任务与目标 |
+| 待办管理 | 快速添加、编辑、完成和删除任务，支持备注、优先级与关键词搜索 |
+| 日期回顾 | 通过日历查看过往任务，按完成状态筛选 |
+| 长短期目标 | 设置目标与期限，关联待办，查看完成进度 |
+| 专注计时 | 25 分钟番茄钟、5 分钟休息，以及自定义倒计时 |
+| 桌面组件 | 将今日待办放在桌面层，随时添加或勾选完成 |
+| MCP 连接 | 通过 Codex 等客户端读取、创建和修改任务与目标 |
 
-**快捷键：** `Ctrl + N` 详细新建 · `Ctrl + F` 搜索 · `Enter` 快捷添加 / 编辑选中项 · `Space` 完成 / 撤销 · `Delete` 删除 · `Esc` 隐藏主窗。编辑弹窗中 Esc 取消。
+## 下载与安装
 
-| 编辑任务 | 中文日历 |
+**运行环境：Windows 10 / 11，.NET Framework 4.8。**
+
+1. 前往 [Releases](https://github.com/Yichesir/ToDoList/releases/latest)，下载 `ToDoList-版本-Setup.exe`。
+2. 将安装包放入用于保存应用的可写文件夹，运行并点击「安装 / 修复」。
+3. 安装完成后打开应用。默认安装位置为该文件夹下的 `installed\Qing`，之后可运行其中的 `Qing.exe`。
+
+## 日常使用
+
+在输入框中写下任务，按 **Enter** 即可添加。需要安排日期、填写备注或关联目标时，点击「详细添加」；双击已有任务即可编辑。
+
+| 任务编辑 | 日期选择 |
 | :---: | :---: |
-| ![任务编辑窗口](assets/task-dialog-1.1.png) | ![自绘月历](assets/calendar-1.1.png) |
+| ![任务编辑窗口](assets/task-dialog-1.1.png) | ![中文日历](assets/calendar-1.1.png) |
 
-## 两个独立组件
+| 操作 | 快捷键 |
+| :--- | :--- |
+| 新建详细待办 | `Ctrl + N` |
+| 搜索任务 | `Ctrl + F` |
+| 完成 / 撤销完成 | 选中任务后按 `Space` |
+| 删除任务 | 选中任务后按 `Delete` |
+| 收起主窗口 | `Esc` |
 
-在「连接与设置」或托盘菜单中切换组件。拖动顶部调整位置，下次启动恢复。
+关闭或最小化主窗口后，应用会收起到托盘。双击托盘图标可恢复窗口；需要退出时，使用托盘菜单中的退出选项。
+
+## 桌面待办与独立计时器
+
+在「连接与设置」中分别开启两个组件，也可以通过托盘菜单切换。拖动组件顶部调整位置，应用会记住位置和开关状态。
 
 | 桌面待办 | 独立计时器 |
 | :---: | :---: |
-| ![桌面待办](assets/desktop-widget.png) | ![独立计时器](assets/timer-widget.png) |
-| 附着 Explorer 桌面层，普通窗口可以覆盖；支持添加和完成任务 | 与主窗共享计时，可单独开关置顶；关闭组件不停止计时 |
+| ![桌面待办组件](assets/desktop-widget.png) | ![独立计时器](assets/timer-widget.png) |
+| 附着在桌面层，普通窗口可以覆盖；支持直接添加和完成任务 | 与主窗口共用计时，可单独开关置顶；关闭组件后计时继续 |
 
-桌面组件需要兼容的 Windows Shell。不支持时会明确报错；混合 DPI、多显示器和不同 Shell 版本仍可能存在差异。实现方式和验证边界见 [桌面组件说明](docs/DESKTOP.md)。
+## 通过 MCP 管理待办
 
-## 连接 Codex 或其他 MCP 客户端
+打开「连接与设置」，复制 MCP 配置并添加到 Codex 或其他支持 stdio MCP 的客户端。连接后，可以直接用自然语言操作待办，例如：
 
-在「连接与设置」中复制实际配置。以下路径只是示例，请按安装位置调整：
+> 添加明天的待办「整理项目文档」，设为高优先级。
 
-```toml
-[mcp_servers.qing]
-command = 'C:/ToDoList/installed/Qing/Qing.Mcp.exe'
-args = ['--data-dir', 'C:/ToDoList/installed/Qing/data']
-```
+> 列出今天未完成的任务。
 
-桌面与 MCP 必须指向同一个数据目录。连接后可以让客户端「添加明天的待办」「列出今天未完成的任务」或「创建一个长期目标」。ToDoList 本身不调用模型，也不修改用户级客户端配置。
+> 建立一个长期目标「完成阅读计划」。
 
-提供 `list_tasks`、`add_task`、`update_task`、`delete_task`、`list_goals`、`add_goal`、`update_goal`、`delete_goal` 八个工具。字段、示例与权限边界见 [MCP 文档](docs/MCP.md)。
+桌面应用与 MCP 共用同一份数据，客户端的修改会同步到界面。配置步骤与工具说明见 [MCP 连接指南](docs/MCP.md)。
 
 ## 数据与更新
 
-数据默认位于安装目录的 `data` 文件夹：
+任务、目标和设置保存在安装目录的 `data` 文件夹。备份时，退出应用并断开 MCP 连接，再复制整个文件夹即可。
 
-| 文件 | 内容 |
-| :--- | :--- |
-| `qing.json` | 任务、目标与专注统计 |
-| `qing.json.bak` | 上一次成功写入的数据库版本 |
-| `ui.json` | 组件状态、位置与计时快照 |
+将新版安装包放入原工作目录后，在「连接与设置 → 从安装包更新」中选择它。应用会保存任务与计时状态，并在更新后重新打开。迁移、恢复和卸载步骤见 [安装与更新指南](docs/UPDATES.md)。
 
-备份前退出应用并断开 MCP 客户端，复制整个 `data` 文件夹。数据库为**未加密的本地 JSON**，请根据内容自行保护备份。安装、修复和卸载保留用户数据；卸载后若要删除数据，需要另行处理。
+## 开发
 
-更新时，将新版安装包放入当前安装所属的工作目录，再选择「连接与设置 → 从安装包更新」。更新保存状态、短暂重启并替换程序，失败时恢复程序文件。没有自动下载或周期联网检查。完整路径规则、手动更新与恢复步骤见 [更新说明](docs/UPDATES.md)。
-
-应用本身无账户、无遥测、无网络监听端口。连接 MCP 后，客户端如何处理或上传任务内容由该客户端决定。
-
-## 从源码构建
-
-在 Windows PowerShell 中进入仓库目录：
+在 Windows PowerShell 中进入仓库目录，执行：
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build.ps1
 ```
 
-脚本使用系统已有的 .NET Framework C# 编译器，不安装 SDK 或库。构建产物在 `.build` 和 `release`，公开安装包不包含开发者的绝对工作目录。若系统缺少所需组件，脚本报错并停止。
+构建使用系统已有的 .NET Framework 编译器，应用产物位于 `.build`，安装包位于 `release`。
 
-主要回归测试：
+[产品规格](docs/SPEC.md) · [桌面组件实现](docs/DESKTOP.md) · [性能说明](docs/PERFORMANCE.md) · [测试记录](docs/VALIDATION.md) · [设计说明](docs/DESIGN.md)
 
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\core-test.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\ui-test.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\modern-ui-test.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\widget-test.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\state-test.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\installer-test.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File .\tests\public-release-test.ps1
-python -B .\tests\test_mcp.py
-```
+## 许可
 
-测试使用 `.build` 内的隔离数据。窗口与组件测试需要可交互的 Windows 桌面，会短暂创建测试窗口。公开版本的 198 项断言与安装集成结果见 [验收记录](docs/VALIDATION.md)。性能采样可运行 `scripts/measure-performance.ps1`；测量方式见 [性能说明](docs/PERFORMANCE.md)。
-
-```text
-ToDoList/
-├─ assets/     Logo、封面和合成数据截图
-├─ docs/       规格、MCP、组件与更新说明
-├─ src/        桌面应用、存储、MCP 与安装器
-├─ scripts/    构建、图标转换与性能采样
-├─ tests/      隔离回归测试
-└─ release/    发布说明；安装包通过 GitHub Releases 分发
-```
-
-## 当前边界
-
-- 最多 10,000 项任务、1,000 个目标，数据库文件上限 64 MiB；写入会序列化整份数据库。
-- 不提供云同步、重复任务、账户体系或跨设备通知。
-- 系统通知是否弹出取决于 Windows 设置；计时按绝对截止时间恢复，避免休眠后的逐秒累积误差。
-- 桌面宿主兼容性不等于所有 Windows / DPI 组合已经验证。
-
-公开仓库只包含源码、测试与演示资源，不包含本地使用数据或原始开发历史。提交问题前请移除任务内容、凭据和个人路径，参见 [安全报告说明](SECURITY.md)。
-
-Logo 与封面使用绘图工具生成，界面截图来自实际应用，内容为测试夹具。[设计说明](docs/DESIGN.md) · [发布说明](release/RELEASE-NOTES.md) · [MIT License](LICENSE)
+[MIT License](LICENSE)
